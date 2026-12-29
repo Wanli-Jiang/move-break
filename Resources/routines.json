@@ -1,0 +1,60 @@
+{
+  "routines": [
+    {
+      "id": "neck-back",
+      "title": "肩颈与上背",
+      "steps": [
+        {"seconds": 120, "title": "慢走热身", "instruction": "离开椅子，在室内轻松走动。肩膀放松、正常呼吸；不要边走边看手机。"},
+        {"seconds": 60, "title": "颈部轻转 · 左右各 3 次", "instruction": "坐直或站直，肩膀放松。慢慢向左转头，舒服处停 5 秒再回正；换右侧。不要甩头、绕颈或用手拉头。"},
+        {"seconds": 60, "title": "肩部绕环 · 前后各 5 次", "instruction": "双臂自然下垂，双肩小幅向上、向后、向下画圈，再反向。动作慢，不要用力耸肩或让脖子跟着转。"},
+        {"seconds": 60, "title": "肩胛轻收 · 5 次", "instruction": "肩膀向后下方轻收，像让两侧肩胛骨靠近。保持 5 秒后充分放松；不挺腰，不憋气。"},
+        {"seconds": 240, "title": "离屏慢走", "instruction": "继续轻松走动 4 分钟，以能自然说话为宜。可去接水；不需要走快、爬楼或完成步数目标。"},
+        {"seconds": 60, "title": "远眺与放松", "instruction": "看向约 6 米外至少 20 秒，自然眨眼，余下时间继续远眺或轻闭眼休息。不要改看手机。"}
+      ]
+    },
+    {
+      "id": "waist-hips",
+      "title": "腰髋与久坐放松",
+      "steps": [
+        {"seconds": 120, "title": "慢走热身", "instruction": "离开椅子，在平坦、没有障碍物的地方轻松走动，先让身体换个姿势。"},
+        {"seconds": 60, "title": "坐姿躯干轻转 · 左右各 3 次", "instruction": "坐在稳固、不滑动的椅子上，双脚着地、髋部朝前。双臂交叉于胸前，躯干小幅转向一侧，舒服处停约 5 秒后回正。"},
+        {"seconds": 60, "title": "坐姿抬膝 · 每侧 5 次", "instruction": "坐直并扶住稳固椅边。左右轮流轻抬膝，再有控制地放下；幅度小即可，不后仰、不用力收腹憋气。"},
+        {"seconds": 60, "title": "脚踝屈伸 · 每侧约 10 次", "instruction": "坐稳，一脚稍向前伸，脚尖缓慢朝前、再轻勾回来，随后换脚。膝盖可略弯；不要把腿或脚尖绷到疼。"},
+        {"seconds": 240, "title": "离屏慢走", "instruction": "自然步幅轻松走动 4 分钟。走动比一直保持某个“标准坐姿”更适合这次休息。"},
+        {"seconds": 60, "title": "远眺与放松", "instruction": "看约 6 米外的物体至少 20 秒，放松眼睛和肩膀，自然呼吸；有需要可小口喝水。"}
+      ]
+    },
+    {
+      "id": "hands-arms",
+      "title": "手腕、前臂与胸肩",
+      "steps": [
+        {"seconds": 120, "title": "慢走热身", "instruction": "把鼠标和手机都放下，起身慢走 2 分钟。让双手自然摆动，不要一边走一边工作。"},
+        {"seconds": 60, "title": "手指握松 · 10 次", "instruction": "双手轻握拳，再自然张开、伸展手指，重复约 10 次。动作轻柔，不用力攥拳；做完就休息。"},
+        {"seconds": 60, "title": "前臂轻伸展 · 每侧约 15 秒", "instruction": "一臂舒适前伸、掌心向下，手腕轻垂；另一手轻扶帮助伸展，保持约 15 秒后换侧。肘不要锁死，不压到疼。"},
+        {"seconds": 60, "title": "肩后侧伸展 · 每侧约 20 秒", "instruction": "一臂轻横过胸前，另一手托住肘部，靠近身体至轻微牵拉感，约 20 秒后换侧。不要耸肩或扭转身体。"},
+        {"seconds": 240, "title": "离屏慢走", "instruction": "再走动 4 分钟，让前臂和双手自然放松。不要拿着手机继续打字。"},
+        {"seconds": 60, "title": "远眺与放松", "instruction": "向约 6 米外看至少 20 秒，之后继续远眺或轻闭眼休息。自然眨眼，不揉眼。"}
+      ]
+    },
+    {
+      "id": "legs-whole-body",
+      "title": "下肢与全身舒展",
+      "steps": [
+        {"seconds": 120, "title": "慢走热身", "instruction": "起身轻松走动 2 分钟。避开楼梯、杂物和滑地，保持能自然说话的强度。"},
+        {"seconds": 60, "title": "坐姿伸膝 · 每侧 5 次", "instruction": "坐在稳固椅子上，轮流缓慢伸直一侧膝盖，短暂停留再放下。不要求伸到最直，不用力绷脚。"},
+        {"seconds": 60, "title": "扶稳提踵 · 5 次", "instruction": "扶住稳固桌沿，双脚平行，缓慢抬起双脚跟，再慢慢放下。若站立不稳，改为坐着抬脚跟；不要扶转椅。"},
+        {"seconds": 60, "title": "轻柔打开胸部 · 3 次", "instruction": "坐直或站直，双臂自然在两侧，肩膀向后下方轻放，胸口微微打开。停约 5 秒后放松；不仰头、不挺腰。"},
+        {"seconds": 240, "title": "离屏慢走", "instruction": "轻松走动 4 分钟。结束前逐渐放慢，保持自然呼吸，不需要额外做深蹲或跑跳。"},
+        {"seconds": 60, "title": "远眺与放松", "instruction": "看约 6 米外至少 20 秒，再让眼睛和呼吸自然放松。确认身体舒适后再回到工作。"}
+      ]
+    }
+  ],
+  "references": [
+    {"name": "NHS：坐姿活动", "url": "https://www.nhs.uk/live-well/exercise/sitting-exercises/"},
+    {"name": "NHS：温和力量活动", "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/"},
+    {"name": "Newcastle Hospitals：工作间隙身体活动", "url": "https://www.newcastle-hospitals.nhs.uk/services/newcastle-occupational-health-service/information-for-staff/physiotherapy/self-help-leaflets/1-minute-body-check/"},
+    {"name": "Mayo Clinic：手腕与前臂伸展", "url": "https://www.mayoclinic.org/healthy-lifestyle/adult-health/multimedia/forearm-stretches/vid-20084698"},
+    {"name": "Mayo Clinic：颈肩伸展", "url": "https://www.youtube.com/watch?v=5lbe9oZbpDs"},
+    {"name": "AAO：眼疲劳与 20-20-20", "url": "https://www.aao.org/eye-health/diseases/what-is-eye-strain"}
+  ]
+}

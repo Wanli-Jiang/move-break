@@ -1,0 +1,14 @@
+.DS_Store
+.build/
+dist/
+*.dSYM/
+*.ips
+*.log
+*.xcuserstate
+xcuserdata/
+.env
+.env.*
+*.p12
+*.p8
+*.pem
+*.key
