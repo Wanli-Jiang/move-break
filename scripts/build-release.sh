@@ -2,19 +2,23 @@
 set -euo pipefail
 umask 022
 
-VERSION=${1:-0.1.0}
+ROOT=$(cd -- "$(dirname -- "$0")/.." && pwd -P)
+DEFAULT_VERSION=$(tr -d '[:space:]' < "$ROOT/VERSION")
+VERSION=${1:-$DEFAULT_VERSION}
 if [[ ! "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
-    echo 'Version must use the form 0.1.0' >&2
+    echo 'Version must use the form 0.2.0' >&2
     exit 2
 fi
-ROOT=$(cd -- "$(dirname -- "$0")/.." && pwd -P)
+
 SDK=$(xcrun --show-sdk-path)
 WORK=$(mktemp -d /private/tmp/move-break-build.XXXXXX)
 trap 'rm -rf -- "$WORK"' EXIT
 mkdir -p "$WORK/Sources" "$ROOT/.build" "$ROOT/dist"
-cp "$ROOT/Sources/main.swift" "$WORK/Sources/main.swift"
+cp "$ROOT"/Sources/*.swift "$WORK/Sources/"
+cp "$ROOT/scripts/make-icon.swift" "$WORK/make-icon.swift"
 cd "$WORK"
 
+SOURCES=(Sources/*.swift)
 for ARCH in arm64 x86_64; do
     xcrun swiftc -O -whole-module-optimization -module-name MoveBreak \
         -target "$ARCH-apple-macos13.0" -sdk "$SDK" \
@@ -23,8 +27,13 @@ for ARCH in arm64 x86_64; do
         -file-prefix-map "$ROOT=/src/move-break" \
         -debug-prefix-map "$WORK=/build/move-break" \
         -debug-prefix-map "$ROOT=/src/move-break" \
-        Sources/main.swift -o "$WORK/MoveBreak-$ARCH"
+        "${SOURCES[@]}" -o "$WORK/MoveBreak-$ARCH"
 done
+
+xcrun swiftc -O -sdk "$SDK" \
+    -framework CoreGraphics -framework ImageIO -framework UniformTypeIdentifiers \
+    "$WORK/make-icon.swift" -o "$WORK/make-icon"
+"$WORK/make-icon" "$WORK/AppIcon.iconset"
 
 APP="$ROOT/.build/MoveBreak.app"
 rm -rf -- "$APP"
@@ -32,7 +41,12 @@ mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
 xcrun lipo -create "$WORK/MoveBreak-arm64" "$WORK/MoveBreak-x86_64" \
     -output "$APP/Contents/MacOS/MoveBreak"
 xcrun strip -S -x "$APP/Contents/MacOS/MoveBreak"
-cp "$ROOT/Resources/routines.json" "$ROOT/Resources/GUIDE.zh-CN.md" "$ROOT/LICENSE" "$APP/Contents/Resources/"
+iconutil -c icns "$WORK/AppIcon.iconset" -o "$APP/Contents/Resources/AppIcon.icns"
+cp "$ROOT/Resources/routines.json" \
+   "$ROOT/Resources/GUIDE.en.md" \
+   "$ROOT/Resources/GUIDE.zh-CN.md" \
+   "$ROOT/LICENSE" \
+   "$APP/Contents/Resources/"
 
 python3 - "$APP" "$VERSION" <<'PY'
 from pathlib import Path
@@ -47,6 +61,7 @@ info = {
     'CFBundleVersion': version,
     'CFBundleShortVersionString': version,
     'CFBundleExecutable': 'MoveBreak',
+    'CFBundleIconFile': 'AppIcon',
     'CFBundlePackageType': 'APPL',
     'LSMinimumSystemVersion': '13.0',
     'LSUIElement': True,

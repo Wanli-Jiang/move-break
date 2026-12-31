@@ -2,59 +2,347 @@
   "routines": [
     {
       "id": "neck-back",
-      "title": "肩颈与上背",
+      "title": {
+        "en": "Neck & Upper Back",
+        "zh-CN": "肩颈与上背"
+      },
       "steps": [
-        {"seconds": 120, "title": "慢走热身", "instruction": "离开椅子，在室内轻松走动。肩膀放松、正常呼吸；不要边走边看手机。"},
-        {"seconds": 60, "title": "颈部轻转 · 左右各 3 次", "instruction": "坐直或站直，肩膀放松。慢慢向左转头，舒服处停 5 秒再回正；换右侧。不要甩头、绕颈或用手拉头。"},
-        {"seconds": 60, "title": "肩部绕环 · 前后各 5 次", "instruction": "双臂自然下垂，双肩小幅向上、向后、向下画圈，再反向。动作慢，不要用力耸肩或让脖子跟着转。"},
-        {"seconds": 60, "title": "肩胛轻收 · 5 次", "instruction": "肩膀向后下方轻收，像让两侧肩胛骨靠近。保持 5 秒后充分放松；不挺腰，不憋气。"},
-        {"seconds": 240, "title": "离屏慢走", "instruction": "继续轻松走动 4 分钟，以能自然说话为宜。可去接水；不需要走快、爬楼或完成步数目标。"},
-        {"seconds": 60, "title": "远眺与放松", "instruction": "看向约 6 米外至少 20 秒，自然眨眼，余下时间继续远眺或轻闭眼休息。不要改看手机。"}
+        {
+          "seconds": 120,
+          "title": {
+            "en": "Easy Walking Warm-Up",
+            "zh-CN": "慢走热身"
+          },
+          "instruction": {
+            "en": "Leave your chair and walk easily indoors. Keep your shoulders relaxed and breathe normally; avoid looking at your phone while walking.",
+            "zh-CN": "离开椅子，在室内轻松走动。肩膀放松、正常呼吸；不要边走边看手机。"
+          }
+        },
+        {
+          "seconds": 60,
+          "title": {
+            "en": "Gentle Neck Turns · 3 Each Side",
+            "zh-CN": "颈部轻转 · 左右各 3 次"
+          },
+          "instruction": {
+            "en": "Sit or stand upright with relaxed shoulders. Slowly turn your head to the left, pause 5 seconds where comfortable, return to center, then switch sides. Avoid jerking, neck circles, or pulling with your hands.",
+            "zh-CN": "坐直或站直，肩膀放松。慢慢向左转头，舒服处停 5 秒再回正；换右侧。不要甩头、绕颈或用手拉头。"
+          }
+        },
+        {
+          "seconds": 60,
+          "title": {
+            "en": "Shoulder Rolls · 5 Each Direction",
+            "zh-CN": "肩部绕环 · 前后各 5 次"
+          },
+          "instruction": {
+            "en": "Let your arms hang naturally. Draw small, slow circles with your shoulders upward, backward, and downward, then reverse. Avoid hard shrugging or turning your neck.",
+            "zh-CN": "双臂自然下垂，双肩小幅向上、向后、向下画圈，再反向。动作慢，不要用力耸肩或让脖子跟着转。"
+          }
+        },
+        {
+          "seconds": 60,
+          "title": {
+            "en": "Gentle Shoulder Blade Squeeze · 5 Reps",
+            "zh-CN": "肩胛轻收 · 5 次"
+          },
+          "instruction": {
+            "en": "Gently draw your shoulder blades back and slightly down as if bringing them closer together. Hold for 5 seconds, then fully relax. Keep your lower back neutral and breathe freely.",
+            "zh-CN": "肩膀向后下方轻收，像让两侧肩胛骨靠近。保持 5 秒后充分放松；不挺腰，不憋气。"
+          }
+        },
+        {
+          "seconds": 240,
+          "title": {
+            "en": "Screen-Free Walk",
+            "zh-CN": "离屏慢走"
+          },
+          "instruction": {
+            "en": "Continue walking easily for 4 minutes at a conversational pace. Refill your water if you like; no fast pace, stairs, or step targets needed.",
+            "zh-CN": "继续轻松走动 4 分钟，以能自然说话为宜。可去接水；不需要走快、爬楼或完成步数目标。"
+          }
+        },
+        {
+          "seconds": 60,
+          "title": {
+            "en": "Distant Gaze & Unwind",
+            "zh-CN": "远眺与放松"
+          },
+          "instruction": {
+            "en": "Look at something at least 6 meters (20 feet) away for 20+ seconds while blinking naturally. Spend the rest of the minute gazing afar or gently resting your eyes—avoid switching to your phone.",
+            "zh-CN": "看向约 6 米外至少 20 秒，自然眨眼，余下时间继续远眺或轻闭眼休息。不要改看手机。"
+          }
+        }
       ]
     },
     {
       "id": "waist-hips",
-      "title": "腰髋与久坐放松",
+      "title": {
+        "en": "Lower Back & Hips",
+        "zh-CN": "腰髋与久坐放松"
+      },
       "steps": [
-        {"seconds": 120, "title": "慢走热身", "instruction": "离开椅子，在平坦、没有障碍物的地方轻松走动，先让身体换个姿势。"},
-        {"seconds": 60, "title": "坐姿躯干轻转 · 左右各 3 次", "instruction": "坐在稳固、不滑动的椅子上，双脚着地、髋部朝前。双臂交叉于胸前，躯干小幅转向一侧，舒服处停约 5 秒后回正。"},
-        {"seconds": 60, "title": "坐姿抬膝 · 每侧 5 次", "instruction": "坐直并扶住稳固椅边。左右轮流轻抬膝，再有控制地放下；幅度小即可，不后仰、不用力收腹憋气。"},
-        {"seconds": 60, "title": "脚踝屈伸 · 每侧约 10 次", "instruction": "坐稳，一脚稍向前伸，脚尖缓慢朝前、再轻勾回来，随后换脚。膝盖可略弯；不要把腿或脚尖绷到疼。"},
-        {"seconds": 240, "title": "离屏慢走", "instruction": "自然步幅轻松走动 4 分钟。走动比一直保持某个“标准坐姿”更适合这次休息。"},
-        {"seconds": 60, "title": "远眺与放松", "instruction": "看约 6 米外的物体至少 20 秒，放松眼睛和肩膀，自然呼吸；有需要可小口喝水。"}
+        {
+          "seconds": 120,
+          "title": {
+            "en": "Easy Walking Warm-Up",
+            "zh-CN": "慢走热身"
+          },
+          "instruction": {
+            "en": "Leave your chair and walk easily on a flat, clear path so your body can switch out of a seated posture.",
+            "zh-CN": "离开椅子，在平坦、没有障碍物的地方轻松走动，先让身体换个姿势。"
+          }
+        },
+        {
+          "seconds": 60,
+          "title": {
+            "en": "Seated Trunk Twist · 3 Each Side",
+            "zh-CN": "坐姿躯干轻转 · 左右各 3 次"
+          },
+          "instruction": {
+            "en": "Sit on a sturdy, non-rolling chair with feet flat and hips facing forward. Cross your arms over your chest, gently turn your torso to one side, pause ~5 seconds where comfortable, then return to center.",
+            "zh-CN": "坐在稳固、不滑动的椅子上，双脚着地、髋部朝前。双臂交叉于胸前，躯干小幅转向一侧，舒服处停约 5 秒后回正。"
+          }
+        },
+        {
+          "seconds": 60,
+          "title": {
+            "en": "Seated Knee Lifts · 5 Each Side",
+            "zh-CN": "坐姿抬膝 · 每侧 5 次"
+          },
+          "instruction": {
+            "en": "Sit tall and hold the sturdy sides of your chair. Alternate gently lifting one knee and lowering it with control. Keep the movement small; do not lean back or hold your breath.",
+            "zh-CN": "坐直并扶住稳固椅边。左右轮流轻抬膝，再有控制地放下；幅度小即可，不后仰、不用力收腹憋气。"
+          }
+        },
+        {
+          "seconds": 60,
+          "title": {
+            "en": "Ankle Flex & Point · ~10 Each Side",
+            "zh-CN": "脚踝屈伸 · 每侧约 10 次"
+          },
+          "instruction": {
+            "en": "Sit steadily and extend one foot slightly forward. Slowly point your toes away, then gently flex them back; switch feet. Keep a slight bend in the knee and stop well before discomfort.",
+            "zh-CN": "坐稳，一脚稍向前伸，脚尖缓慢朝前、再轻勾回来，随后换脚。膝盖可略弯；不要把腿或脚尖绷到疼。"
+          }
+        },
+        {
+          "seconds": 240,
+          "title": {
+            "en": "Screen-Free Walk",
+            "zh-CN": "离屏慢走"
+          },
+          "instruction": {
+            "en": "Walk at a natural stride for 4 minutes. Moving around helps more during this break than trying to hold a rigid posture.",
+            "zh-CN": "自然步幅轻松走动 4 分钟。走动比一直保持某个“标准坐姿”更适合这次休息。"
+          }
+        },
+        {
+          "seconds": 60,
+          "title": {
+            "en": "Distant Gaze & Unwind",
+            "zh-CN": "远眺与放松"
+          },
+          "instruction": {
+            "en": "Look at an object about 6 meters (20 feet) away for at least 20 seconds. Relax your eyes and shoulders, breathe naturally, and take a sip of water if needed.",
+            "zh-CN": "看约 6 米外的物体至少 20 秒，放松眼睛和肩膀，自然呼吸；有需要可小口喝水。"
+          }
+        }
       ]
     },
     {
       "id": "hands-arms",
-      "title": "手腕、前臂与胸肩",
+      "title": {
+        "en": "Wrists, Forearms & Shoulders",
+        "zh-CN": "手腕、前臂与胸肩"
+      },
       "steps": [
-        {"seconds": 120, "title": "慢走热身", "instruction": "把鼠标和手机都放下，起身慢走 2 分钟。让双手自然摆动，不要一边走一边工作。"},
-        {"seconds": 60, "title": "手指握松 · 10 次", "instruction": "双手轻握拳，再自然张开、伸展手指，重复约 10 次。动作轻柔，不用力攥拳；做完就休息。"},
-        {"seconds": 60, "title": "前臂轻伸展 · 每侧约 15 秒", "instruction": "一臂舒适前伸、掌心向下，手腕轻垂；另一手轻扶帮助伸展，保持约 15 秒后换侧。肘不要锁死，不压到疼。"},
-        {"seconds": 60, "title": "肩后侧伸展 · 每侧约 20 秒", "instruction": "一臂轻横过胸前，另一手托住肘部，靠近身体至轻微牵拉感，约 20 秒后换侧。不要耸肩或扭转身体。"},
-        {"seconds": 240, "title": "离屏慢走", "instruction": "再走动 4 分钟，让前臂和双手自然放松。不要拿着手机继续打字。"},
-        {"seconds": 60, "title": "远眺与放松", "instruction": "向约 6 米外看至少 20 秒，之后继续远眺或轻闭眼休息。自然眨眼，不揉眼。"}
+        {
+          "seconds": 120,
+          "title": {
+            "en": "Easy Walking Warm-Up",
+            "zh-CN": "慢走热身"
+          },
+          "instruction": {
+            "en": "Put down both mouse and phone, stand up, and walk easily for 2 minutes. Let your hands swing naturally instead of working while walking.",
+            "zh-CN": "把鼠标和手机都放下，起身慢走 2 分钟。让双手自然摆动，不要一边走一边工作。"
+          }
+        },
+        {
+          "seconds": 60,
+          "title": {
+            "en": "Gentle Finger Clench & Spread · 10 Reps",
+            "zh-CN": "手指握松 · 10 次"
+          },
+          "instruction": {
+            "en": "Lightly close your hands into soft fists, then naturally open and spread your fingers for about 10 reps. Stay gentle—do not squeeze hard, and rest once finished.",
+            "zh-CN": "双手轻握拳，再自然张开、伸展手指，重复约 10 次。动作轻柔，不用力攥拳；做完就休息。"
+          }
+        },
+        {
+          "seconds": 60,
+          "title": {
+            "en": "Gentle Forearm Stretch · ~15s Each Side",
+            "zh-CN": "前臂轻伸展 · 每侧约 15 秒"
+          },
+          "instruction": {
+            "en": "Extend one arm comfortably forward, palm down, letting the wrist droop softly. Use the other hand to add a gentle stretch for ~15 seconds, then switch sides. Avoid locking your elbow or pressing into pain.",
+            "zh-CN": "一臂舒适前伸、掌心向下，手腕轻垂；另一手轻扶帮助伸展，保持约 15 秒后换侧。肘不要锁死，不压到疼。"
+          }
+        },
+        {
+          "seconds": 60,
+          "title": {
+            "en": "Posterior Shoulder Stretch · ~20s Each Side",
+            "zh-CN": "肩后侧伸展 · 每侧约 20 秒"
+          },
+          "instruction": {
+            "en": "Bring one arm lightly across your chest and support the elbow with the opposite hand until you feel a mild stretch for ~20 seconds, then switch sides. Avoid shrugging or twisting your torso.",
+            "zh-CN": "一臂轻横过胸前，另一手托住肘部，靠近身体至轻微牵拉感，约 20 秒后换侧。不要耸肩或扭转身体。"
+          }
+        },
+        {
+          "seconds": 240,
+          "title": {
+            "en": "Screen-Free Walk",
+            "zh-CN": "离屏慢走"
+          },
+          "instruction": {
+            "en": "Walk easily for another 4 minutes so your forearms and hands can unwind naturally. Avoid holding your phone to type.",
+            "zh-CN": "再走动 4 分钟，让前臂和双手自然放松。不要拿着手机继续打字。"
+          }
+        },
+        {
+          "seconds": 60,
+          "title": {
+            "en": "Distant Gaze & Unwind",
+            "zh-CN": "远眺与放松"
+          },
+          "instruction": {
+            "en": "Look at least 6 meters (20 feet) away for 20+ seconds, then continue gazing afar or gently closing your eyes. Blink naturally and avoid rubbing your eyes.",
+            "zh-CN": "向约 6 米外看至少 20 秒，之后继续远眺或轻闭眼休息。自然眨眼，不揉眼。"
+          }
+        }
       ]
     },
     {
       "id": "legs-whole-body",
-      "title": "下肢与全身舒展",
+      "title": {
+        "en": "Legs & Full-Body Unwind",
+        "zh-CN": "下肢与全身舒展"
+      },
       "steps": [
-        {"seconds": 120, "title": "慢走热身", "instruction": "起身轻松走动 2 分钟。避开楼梯、杂物和滑地，保持能自然说话的强度。"},
-        {"seconds": 60, "title": "坐姿伸膝 · 每侧 5 次", "instruction": "坐在稳固椅子上，轮流缓慢伸直一侧膝盖，短暂停留再放下。不要求伸到最直，不用力绷脚。"},
-        {"seconds": 60, "title": "扶稳提踵 · 5 次", "instruction": "扶住稳固桌沿，双脚平行，缓慢抬起双脚跟，再慢慢放下。若站立不稳，改为坐着抬脚跟；不要扶转椅。"},
-        {"seconds": 60, "title": "轻柔打开胸部 · 3 次", "instruction": "坐直或站直，双臂自然在两侧，肩膀向后下方轻放，胸口微微打开。停约 5 秒后放松；不仰头、不挺腰。"},
-        {"seconds": 240, "title": "离屏慢走", "instruction": "轻松走动 4 分钟。结束前逐渐放慢，保持自然呼吸，不需要额外做深蹲或跑跳。"},
-        {"seconds": 60, "title": "远眺与放松", "instruction": "看约 6 米外至少 20 秒，再让眼睛和呼吸自然放松。确认身体舒适后再回到工作。"}
+        {
+          "seconds": 120,
+          "title": {
+            "en": "Easy Walking Warm-Up",
+            "zh-CN": "慢走热身"
+          },
+          "instruction": {
+            "en": "Stand up and walk easily for 2 minutes. Avoid stairs, clutter, and slippery floors, keeping an easy conversational pace.",
+            "zh-CN": "起身轻松走动 2 分钟。避开楼梯、杂物和滑地，保持能自然说话的强度。"
+          }
+        },
+        {
+          "seconds": 60,
+          "title": {
+            "en": "Seated Knee Extensions · 5 Each Side",
+            "zh-CN": "坐姿伸膝 · 每侧 5 次"
+          },
+          "instruction": {
+            "en": "Sit on a sturdy chair and alternate slowly straightening one knee, pausing briefly before lowering. No need to lock the knee fully or force your foot.",
+            "zh-CN": "坐在稳固椅子上，轮流缓慢伸直一侧膝盖，短暂停留再放下。不要求伸到最直，不用力绷脚。"
+          }
+        },
+        {
+          "seconds": 60,
+          "title": {
+            "en": "Supported Heel Raises · 5 Reps",
+            "zh-CN": "扶稳提踵 · 5 次"
+          },
+          "instruction": {
+            "en": "Hold a sturdy desk edge with feet parallel; slowly raise both heels and lower them gently. If balance feels uncertain, do seated heel raises instead—never brace on a rolling chair.",
+            "zh-CN": "扶住稳固桌沿，双脚平行，缓慢抬起双脚跟，再慢慢放下。若站立不稳，改为坐着抬脚跟；不要扶转椅。"
+          }
+        },
+        {
+          "seconds": 60,
+          "title": {
+            "en": "Gentle Chest Opener · 3 Reps",
+            "zh-CN": "轻柔打开胸部 · 3 次"
+          },
+          "instruction": {
+            "en": "Sit or stand upright with arms at your sides. Gently settle your shoulders back and down to open the chest slightly for ~5 seconds, then relax. Avoid tilting your head back or overarching your lower back.",
+            "zh-CN": "坐直或站直，双臂自然在两侧，肩膀向后下方轻放，胸口微微打开。停约 5 秒后放松；不仰头、不挺腰。"
+          }
+        },
+        {
+          "seconds": 240,
+          "title": {
+            "en": "Screen-Free Walk",
+            "zh-CN": "离屏慢走"
+          },
+          "instruction": {
+            "en": "Walk easily for 4 minutes, slowing gradually near the end with natural breathing. No squats, jumps, or strenuous effort needed.",
+            "zh-CN": "轻松走动 4 分钟。结束前逐渐放慢，保持自然呼吸，不需要额外做深蹲或跑跳。"
+          }
+        },
+        {
+          "seconds": 60,
+          "title": {
+            "en": "Distant Gaze & Unwind",
+            "zh-CN": "远眺与放松"
+          },
+          "instruction": {
+            "en": "Look at least 6 meters (20 feet) away for 20+ seconds, then let your eyes and breathing relax. Make sure you feel comfortable before returning to work.",
+            "zh-CN": "看约 6 米外至少 20 秒，再让眼睛和呼吸自然放松。确认身体舒适后再回到工作。"
+          }
+        }
       ]
     }
   ],
   "references": [
-    {"name": "NHS：坐姿活动", "url": "https://www.nhs.uk/live-well/exercise/sitting-exercises/"},
-    {"name": "NHS：温和力量活动", "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/"},
-    {"name": "Newcastle Hospitals：工作间隙身体活动", "url": "https://www.newcastle-hospitals.nhs.uk/services/newcastle-occupational-health-service/information-for-staff/physiotherapy/self-help-leaflets/1-minute-body-check/"},
-    {"name": "Mayo Clinic：手腕与前臂伸展", "url": "https://www.mayoclinic.org/healthy-lifestyle/adult-health/multimedia/forearm-stretches/vid-20084698"},
-    {"name": "Mayo Clinic：颈肩伸展", "url": "https://www.youtube.com/watch?v=5lbe9oZbpDs"},
-    {"name": "AAO：眼疲劳与 20-20-20", "url": "https://www.aao.org/eye-health/diseases/what-is-eye-strain"}
+    {
+      "name": {
+        "en": "NHS: Sitting exercises",
+        "zh-CN": "NHS：坐姿活动"
+      },
+      "url": "https://www.nhs.uk/live-well/exercise/sitting-exercises/"
+    },
+    {
+      "name": {
+        "en": "NHS: Gentle strength exercises",
+        "zh-CN": "NHS：温和力量活动"
+      },
+      "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/"
+    },
+    {
+      "name": {
+        "en": "Newcastle Hospitals: 1-minute body check",
+        "zh-CN": "Newcastle Hospitals：工作间隙身体活动"
+      },
+      "url": "https://www.newcastle-hospitals.nhs.uk/services/newcastle-occupational-health-service/information-for-staff/physiotherapy/self-help-leaflets/1-minute-body-check/"
+    },
+    {
+      "name": {
+        "en": "Mayo Clinic: Forearm stretches",
+        "zh-CN": "Mayo Clinic：手腕与前臂伸展"
+      },
+      "url": "https://www.mayoclinic.org/healthy-lifestyle/adult-health/multimedia/forearm-stretches/vid-20084698"
+    },
+    {
+      "name": {
+        "en": "Mayo Clinic: Neck and shoulder stretches",
+        "zh-CN": "Mayo Clinic：颈肩伸展"
+      },
+      "url": "https://www.youtube.com/watch?v=5lbe9oZbpDs"
+    },
+    {
+      "name": {
+        "en": "AAO: Eye strain and the 20-20-20 rule",
+        "zh-CN": "AAO：眼疲劳与 20-20-20"
+      },
+      "url": "https://www.aao.org/eye-health/diseases/what-is-eye-strain"
+    }
   ]
 }
